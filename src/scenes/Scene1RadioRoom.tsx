@@ -117,7 +117,7 @@ export const Scene1RadioRoom: React.FC<SceneProps> = ({ onNextScene }) => {
         <div className="title-splash-overlay">
           <div className="splash-card">
             <div className="splash-subtitle">ПРОЕКТ ИССЛЕДОВАНИЯ КОСМОСА</div>
-            <h1 className="splash-title">COSMOBYTE</h1>
+            <h1 className="splash-title">АПОЛЛОН-11</h1>
             <div className="splash-divider" />
             <div className="splash-caption">ГЛАВА 1: В ПОИСКАХ СЕКРЕТНОГО РЕЦЕПТА</div>
           </div>

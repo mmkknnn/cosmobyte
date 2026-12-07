@@ -136,7 +136,7 @@ export const VictoryScene: React.FC<SceneProps> = ({ onNextScene, onGoToMenu }) 
               🚀 <strong>Дорогие экипажи и капитан Хоря!</strong>
             </p>
             <p className="greeting-paragraph">
-              Команда <strong>CosmoByte</strong> преодолела плотные слои атмосферы, обошла космические вихри и доставила ответ на главный вопрос экспедиции!
+              Команда <strong>АПОЛЛОН-11</strong> преодолела плотные слои атмосферы, обошла космические вихри и доставила ответ на главный вопрос экспедиции!
             </p>
             <p className="greeting-paragraph highlight">
               «Секретный рецепт космического чуда» — это дружба, сплочённость команды и хорошее настроение. Вот и весь секрет!
@@ -146,7 +146,7 @@ export const VictoryScene: React.FC<SceneProps> = ({ onNextScene, onGoToMenu }) 
             </p>
             <div className="greeting-signature">
               <span>С наступающим Новым годом, друзья! Счастливого полёта! 🎄✨</span>
-              <span className="sign-crew">— Ваш экипаж CosmoByte-1</span>
+              <span className="sign-crew">— Ваш экипаж Аполлон-11</span>
             </div>
           </div>
 

@@ -1,4 +1,4 @@
-// Centralized Asset Registry for CosmoByte
+// Centralized Asset Registry for Аполлон-11
 // All graphics are loaded through this system.
 // In the future, replacing asset paths here or placing new files in public/assets/
 // will update the game seamlessly without modifying scene logic.
@@ -60,7 +60,7 @@ const RAW_ASSETS = {
       aspectRatio: '16:9',
       format: 'PNG',
       background: 'Opaque' as const,
-      description: 'Briefing auditorium of CosmoByte corporation with holographic star charts.'
+      description: 'Briefing auditorium of Аполлон-11 corporation with holographic star charts.'
     },
     rocket_interior: {
       id: 'rocket_interior',
@@ -72,7 +72,7 @@ const RAW_ASSETS = {
       aspectRatio: '16:9',
       format: 'PNG',
       background: 'Opaque' as const,
-      description: 'Intricate command cockpit of CosmoByte-1 spacecraft.'
+      description: 'Intricate command cockpit of Аполлон-11 spacecraft.'
     },
     space: {
       id: 'space',

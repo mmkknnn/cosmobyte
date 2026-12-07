@@ -30,7 +30,7 @@ export const HeaderUI: React.FC<HeaderUIProps> = ({
       <div className="header-left">
         <div className="brand-badge">
           <span className="brand-dot" />
-          <span className="brand-title">COSMOBYTE</span>
+          <span className="brand-title">АПОЛЛОН-11</span>
         </div>
       </div>
 

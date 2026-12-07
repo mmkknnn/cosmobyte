@@ -128,10 +128,10 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
       const key = String(target).toLowerCase().trim();
       const resolved = SCENE_MAP[key];
       if (resolved) {
-        console.log(`%c🚀 [CosmoByte Cheat] Переход на сцену: ${resolved}`, 'color: #38bdf8; font-weight: bold; font-size: 13px;');
+        console.log(`%c🚀 [Аполлон-11 Cheat] Переход на сцену: ${resolved}`, 'color: #38bdf8; font-weight: bold; font-size: 13px;');
         setScene(resolved);
       } else {
-        console.warn(`[CosmoByte Cheat] Неизвестная сцена: "${target}". Используйте cosmo.scenes() для списка.`);
+        console.warn(`[Аполлон-11 Cheat] Неизвестная сцена: "${target}". Используйте cosmo.scenes() для списка.`);
       }
     };
 
@@ -161,7 +161,7 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
     (window as unknown as { cosmo: typeof cosmoCheat; gotoScene: typeof cheatGoto }).gotoScene = cheatGoto;
 
     console.log(
-      '%c🎮 CosmoByte Cheat Console%c\nЧтобы быстро перепрыгнуть на любую сцену, введите в консоли:\n%ccosmo.goto("rangers")%c или %ccosmo.scenes()%c для списка всех сцен.',
+      '%c🎮 Аполлон-11 Cheat Console%c\nЧтобы быстро перепрыгнуть на любую сцену, введите в консоли:\n%ccosmo.goto("rangers")%c или %ccosmo.scenes()%c для списка всех сцен.',
       'background: #0284c7; color: #fff; padding: 3px 8px; border-radius: 4px; font-weight: bold;',
       'color: #cbd5e1;',
       'color: #38bdf8; font-weight: bold;',

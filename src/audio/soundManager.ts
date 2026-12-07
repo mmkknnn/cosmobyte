@@ -1,4 +1,4 @@
-// Pure Web Audio API retro sound synthesizer for CosmoByte
+// Pure Web Audio API retro sound synthesizer for Аполлон-11
 // Zero external audio files required, instant playback
 
 class SoundManager {
