@@ -9,15 +9,14 @@
 3. Сделайте пуш в `main` (или запустите workflow вручную во вкладке **Actions**).
 4. Игра будет доступна по адресу `https://<ваш-логин>.github.io/<имя-репозитория>/`.
 
-Базовый путь (`/<имя-репозитория>/`) вычисляется автоматически в GitHub Actions, поэтому менять ничего не нужно. Локально (`npm run dev`) игра работает с корня `/`.
+Игра опубликована на собственном домене **apollon11.mnk3.space**. Файл `public/CNAME` содержит адрес домена, а базовый путь сборки всегда `/` (`vite.config.ts`).
 
-Проверить сборку с базовым путём локально можно так (PowerShell):
+Настройка своего домена:
+1. DNS: CNAME-запись `apollon11.mnk3.space` → `mmkknnn.github.io` (уже создана).
+2. В **Settings → Pages → Custom domain** введите `apollon11.mnk3.space` и нажмите **Save**.
+3. Дождитесь проверки DNS и выпуска сертификата, затем включите **Enforce HTTPS**.
 
-```powershell
-$env:GITHUB_ACTIONS='true'; $env:GITHUB_REPOSITORY='user/cosmobyte'; npm run build; npx vite preview
-```
-
-Тогда игра откроется по адресу `http://localhost:4173/cosmobyte/`.
+Проверить сборку локально: `npm run build`, затем `npx vite preview` (адрес `http://localhost:4173/`).
 
 Интерактивная браузерная sci-fi новелла с элементами JRPG и аркады в стилистике **Final Fantasy VI × VA-11 Hall-A × Deltarune**.
 
