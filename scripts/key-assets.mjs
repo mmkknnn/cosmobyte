@@ -35,9 +35,9 @@ const MANIFEST = [
   { raw: 'star_shard', out: 'sprites/star_shard', w: 64, h: 64, mode: 'fit' },
   { raw: 'laser_bolt', out: 'sprites/laser_bolt', w: 32, h: 32, mode: 'fit' },
   // characters (portraits, 512×512, transparent)
-  { raw: 'boss_serious', out: 'characters/boss/serious', w: 512, h: 512, mode: 'fit' },
-  { raw: 'boss_inspiring', out: 'characters/boss/inspiring', w: 512, h: 512, mode: 'fit' },
-  { raw: 'boss_proud', out: 'characters/boss/proud', w: 512, h: 512, mode: 'fit' },
+  { raw: 'boss_v2_serious', out: 'characters/boss/serious', w: 512, h: 512, mode: 'fit' },
+  { raw: 'boss_v2_inspiring', out: 'characters/boss/inspiring', w: 512, h: 512, mode: 'fit' },
+  { raw: 'boss_v2_proud', out: 'characters/boss/proud', w: 512, h: 512, mode: 'fit' },
   { raw: 'crew_01_determined', out: 'characters/crew_01/determined', w: 512, h: 512, mode: 'fit' },
   { raw: 'crew_01_focused', out: 'characters/crew_01/focused', w: 512, h: 512, mode: 'fit' },
   { raw: 'crew_02_v2_thoughtful', out: 'characters/crew_02/thoughtful', w: 512, h: 512, mode: 'fit' },
