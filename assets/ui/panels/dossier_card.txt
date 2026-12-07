@@ -1,0 +1,18 @@
+UI_CREW_DOSSIER_FRAME
+
+Recommended resolution: 560×620
+Aspect ratio: 0.9:1
+Format: PNG
+Background: Transparent
+
+Purpose:
+Dossier presentation card for the 5 crew members in Scene 2.
+
+Description:
+Sci-fi personnel file card with biometric scanner frame, stat gauges, and holographic seal.
+
+Framing:
+Card modal frame.
+
+Additional Requirements:
+Retro-futuristic military/corporate registry styling.

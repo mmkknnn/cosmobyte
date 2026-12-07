@@ -1,0 +1,4 @@
+SPRITE_SPACE_RANGER_SHIP
+Recommended resolution: 64x64
+Format: PNG/SVG
+Background: Transparent

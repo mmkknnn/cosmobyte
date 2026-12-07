@@ -1,0 +1,18 @@
+UI_JRPG_DIALOGUE_PANEL
+
+Recommended resolution: 1180×200
+Aspect ratio: 5.9:1
+Format: PNG
+Background: Transparent
+
+Purpose:
+JRPG / VA-11 Hall-A style dialogue border frame.
+
+Description:
+Dark semi-transparent panel with dual-tone cybernetic border, neon corner notches, and portrait docking port.
+
+Framing:
+Full-width bottom anchored panel frame.
+
+Additional Requirements:
+Supports 9-slice / slice scaling.

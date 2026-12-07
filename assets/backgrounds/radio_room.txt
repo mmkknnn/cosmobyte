@@ -1,0 +1,18 @@
+RADIO_ROOM_BACKGROUND
+
+Recommended resolution: 1920×1080
+Aspect ratio: 16:9
+Format: PNG
+Background: Opaque
+
+Purpose:
+Background for Scene 1 (The Mysterious Message). Depicts ground station at night.
+
+Description:
+Pixel art interior of a futuristic space radio station. A radio operator sits in front of multiple monitors and communication equipment.
+
+Framing:
+Standard
+
+Additional Requirements:
+Dark room ambiance, glowing CRT monitors with waveforms, glowing green and cyan status LEDs, desk clutter, coffee mug.

@@ -1,0 +1,328 @@
+.dossier-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(3, 7, 18, 0.85);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 60;
+  animation: fadeInDossier 0.35s ease-out;
+  padding: 24px;
+}
+
+.dossier-modal {
+  width: 980px;
+  max-width: 95%;
+  background: rgba(11, 17, 32, 0.96);
+  border: 2px solid #38bdf8;
+  border-radius: 10px;
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.9),
+    0 0 25px rgba(56, 189, 248, 0.25);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.dossier-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: rgba(15, 23, 42, 0.8);
+  border-bottom: 2px solid #38bdf8;
+}
+
+.dossier-title-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dossier-tag {
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: #f8fafc;
+}
+
+.dossier-counter {
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+.dossier-status-badge {
+  font-family: 'Courier New', monospace;
+  font-size: 11px;
+  font-weight: bold;
+  color: #22c55e;
+  background: rgba(34, 197, 94, 0.15);
+  border: 1px solid rgba(34, 197, 94, 0.4);
+  padding: 2px 8px;
+  border-radius: 4px;
+  letter-spacing: 1px;
+}
+
+.dossier-content {
+  display: flex;
+  gap: 32px;
+  padding: 24px 32px;
+}
+
+/* Left column */
+.dossier-left-col {
+  width: 320px;
+  padding: 28px 24px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dossier-portrait-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  background: #030712;
+  border: 2px solid #38bdf8;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.8);
+}
+
+.dossier-portrait-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.dossier-corner-accent {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border: 3px solid;
+}
+
+.dossier-corner-accent.top-left {
+  top: 4px;
+  left: 4px;
+  border-right: none;
+  border-bottom: none;
+}
+
+.dossier-corner-accent.bottom-right {
+  bottom: 4px;
+  right: 4px;
+  border-left: none;
+  border-top: none;
+}
+
+.dossier-quote-box {
+  background: rgba(15, 23, 42, 0.6);
+  border-left: 3px solid #38bdf8;
+  padding: 10px 14px;
+  border-radius: 0 6px 6px 0;
+  position: relative;
+}
+
+.quote-mark {
+  font-size: 24px;
+  line-height: 1;
+  color: #38bdf8;
+  opacity: 0.5;
+  position: absolute;
+  top: 4px;
+  left: 6px;
+}
+
+.dossier-quote-text {
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  font-style: italic;
+  color: #cbd5e1;
+  margin: 0;
+  padding-left: 12px;
+  line-height: 1.4;
+}
+
+/* Right column */
+.dossier-right-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dossier-char-name {
+  font-family: 'Courier New', monospace;
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  margin: 0 0 4px 0;
+}
+
+.dossier-char-role {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.role-title {
+  color: #e2e8f0;
+  font-weight: bold;
+}
+
+.role-separator {
+  color: #475569;
+}
+
+.dossier-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.section-title {
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  color: #94a3b8;
+  margin: 0;
+  border-bottom: 1px dashed rgba(148, 163, 184, 0.3);
+  padding-bottom: 4px;
+}
+
+.dossier-bio-text {
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #cbd5e1;
+  margin: 0;
+}
+
+/* Stats list */
+.stats-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.stat-specialty-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(15, 23, 42, 0.7);
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: 1px solid rgba(56, 189, 248, 0.2);
+}
+
+.stat-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  font-weight: bold;
+  color: #94a3b8;
+  letter-spacing: 0.5px;
+}
+
+.stat-specialty-val {
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.stat-bar-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.stat-bar-header {
+  display: flex;
+  justify-content: space-between;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+}
+
+.stat-val {
+  color: #f8fafc;
+  font-weight: bold;
+}
+
+.stat-bar-track {
+  width: 100%;
+  height: 8px;
+  background: #0f172a;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stat-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.stat-bar-fill.intelligence {
+  background: linear-gradient(90deg, #0284c7, #38bdf8);
+}
+
+.stat-bar-fill.bravery {
+  background: linear-gradient(90deg, #d97706, #fbbf24);
+}
+
+.stat-bar-fill.endurance {
+  background: linear-gradient(90deg, #059669, #34d399);
+}
+
+/* Actions */
+.dossier-actions {
+  margin-top: 8px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.dossier-btn-next {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  color: #030712;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.dossier-btn-next:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.3);
+}
+
+@keyframes fadeInDossier {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

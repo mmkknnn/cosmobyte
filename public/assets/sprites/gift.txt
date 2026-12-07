@@ -1,0 +1,12 @@
+SPRITE_FALLING_GIFT
+
+Recommended resolution: 64×64
+Aspect ratio: 1:1
+Format: PNG
+Background: Transparent
+
+Purpose:
+Holiday easter-egg falling obstacle (Cosmic Holiday Gift Box).
+
+Description:
+A festive red and golden gift box with ribbon bow, floating through space.

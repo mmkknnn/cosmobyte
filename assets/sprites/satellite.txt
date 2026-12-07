@@ -1,0 +1,18 @@
+SPRITE_FALLING_SATELLITE
+
+Recommended resolution: 64×64
+Aspect ratio: 1:1
+Format: PNG
+Background: Transparent
+
+Purpose:
+Orbital debris obstacle (Decommissioned Satellite).
+
+Description:
+Broken communication satellite with dual solar arrays and blinking antenna.
+
+Framing:
+Isometric orbital drift.
+
+Additional Requirements:
+High contrast against space backdrop.

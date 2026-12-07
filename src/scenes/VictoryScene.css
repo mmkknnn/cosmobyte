@@ -1,0 +1,288 @@
+.victory-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #030712;
+}
+
+.victory-space-ambient {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 30%, rgba(168, 85, 247, 0.15) 0%, rgba(3, 7, 18, 0.6) 70%, #030712 100%);
+  pointer-events: none;
+}
+
+.fireworks-canvas {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 15;
+}
+
+/* Orbital Vista */
+.orbital-vista {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.floating-earth-sphere {
+  position: absolute;
+  bottom: -450px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 900px;
+  height: 900px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 20%, #38bdf8 0%, #0284c7 35%, #082f49 70%, #030712 100%);
+  box-shadow: 0 0 80px rgba(56, 189, 248, 0.35);
+  opacity: 0.75;
+}
+
+.shining-star-beacon {
+  position: absolute;
+  top: 90px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.star-core {
+  color: #facc15;
+  filter: drop-shadow(0 0 25px #facc15);
+  animation: starPulse 1.5s infinite alternate;
+}
+
+.star-rings {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 1px dashed rgba(250, 204, 21, 0.5);
+  animation: rotateStarRing 10s linear infinite;
+}
+
+/* Victory Card */
+.victory-card-wrapper {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 30;
+  padding: 30px;
+}
+
+.victory-card {
+  width: 780px;
+  max-width: 94%;
+  background: rgba(11, 15, 25, 0.95);
+  border: 2px solid #facc15;
+  border-radius: 12px;
+  padding: 24px 34px;
+  text-align: center;
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.9),
+    0 0 35px rgba(250, 204, 21, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeInVictory 0.6s ease-out;
+}
+
+.holiday-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Courier New', monospace;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: #fde047;
+  background: rgba(250, 204, 21, 0.15);
+  border: 1px solid rgba(250, 204, 21, 0.4);
+  padding: 4px 16px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+}
+
+.victory-title {
+  font-family: 'Courier New', monospace;
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  color: #ffffff;
+  margin: 0;
+  text-shadow: 0 0 25px rgba(250, 204, 21, 0.6);
+}
+
+.secret-phrase-callout {
+  margin: 6px 0 14px 0;
+  padding: 4px 16px;
+  background: rgba(225, 29, 72, 0.2);
+  border: 1px solid #f43f5e;
+  border-radius: 4px;
+}
+
+.secret-label {
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  font-weight: 900;
+  color: #fecdd3;
+  letter-spacing: 1.5px;
+}
+
+/* Greeting Letter Box */
+.holiday-letter-box {
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: 8px;
+  padding: 14px 20px;
+  text-align: left;
+  margin-bottom: 14px;
+  width: 100%;
+}
+
+.greeting-paragraph {
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #e2e8f0;
+  margin: 0 0 8px 0;
+}
+
+.greeting-paragraph.highlight {
+  color: #fef08a;
+  background: rgba(250, 204, 21, 0.1);
+  padding: 6px 10px;
+  border-radius: 4px;
+  border-left: 3px solid #facc15;
+}
+
+.greeting-signature {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+.sign-crew {
+  color: #cbd5e1;
+  font-style: italic;
+}
+
+/* Shards Award Banner */
+.shards-award-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background: rgba(23, 37, 84, 0.7);
+  border: 1px solid rgba(250, 204, 21, 0.5);
+  border-radius: 6px;
+  padding: 8px 18px;
+  margin-bottom: 16px;
+  width: 100%;
+}
+
+.shard-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  font-weight: 900;
+  color: #facc15;
+}
+
+.shard-star.glow {
+  color: #facc15;
+  filter: drop-shadow(0 0 8px #facc15);
+  animation: starPulse 1s infinite alternate;
+}
+
+.shards-divider {
+  color: #94a3b8;
+  font-weight: bold;
+}
+
+.award-tag {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Courier New', monospace;
+  font-size: 11px;
+  font-weight: bold;
+  color: #94a3b8;
+  margin-left: 12px;
+  padding-left: 12px;
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Actions */
+.victory-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.victory-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.victory-btn.primary {
+  background: linear-gradient(135deg, #0284c7 0%, #38bdf8 100%);
+  border: none;
+  color: #030712;
+  box-shadow: 0 4px 15px rgba(56, 189, 248, 0.4);
+}
+
+.victory-btn.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(56, 189, 248, 0.6);
+}
+
+.victory-btn.secondary {
+  background: transparent;
+  border: 1px solid #64748b;
+  color: #cbd5e1;
+}
+
+.victory-btn.secondary:hover {
+  border-color: #ffffff;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+@keyframes starPulse {
+  from { transform: scale(0.95); opacity: 0.85; }
+  to { transform: scale(1.15); opacity: 1; }
+}
+
+@keyframes rotateStarRing {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes fadeInVictory {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}

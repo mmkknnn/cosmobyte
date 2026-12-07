@@ -1,0 +1,18 @@
+UI_BIG_LAUNCH_BUTTON
+
+Recommended resolution: 260×110
+Aspect ratio: 2.36:1
+Format: PNG
+Background: Transparent
+
+Purpose:
+Interactive ignition trigger button in Scene 3 countdown.
+
+Description:
+Heavy industrial emergency launch push-button with safety chevron border and glowing red core.
+
+Framing:
+Centered UI interactive element.
+
+Additional Requirements:
+Distinct hover and active pressed state visual cues.

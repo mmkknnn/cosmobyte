@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+================================================================================
+ASSET PLACEHOLDER SPECIFICATION
+Name: SPRITE_ROCKET_STAGE3
+Purpose: Player ship during Stage 3 and orbital entry.
+Recommended resolution: 80×160
+Aspect ratio: 1:2
+Format: PNG
+Background: Transparent
+================================================================================
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 160" width="80" height="160">
+  <!-- Tech Bounding Box -->
+  <rect x="1" y="1" width="78" height="158" rx="4" fill="#030712" fill-opacity="0.8" stroke="#93c5fd" stroke-width="1" stroke-dasharray="4 2"/>
+
+  <!-- Corner Brackets -->
+  <path d="M 3 8 L 3 3 L 8 3" fill="none" stroke="#93c5fd" stroke-width="1.5"/>
+  <path d="M 72 3 L 77 3 L 77 8" fill="none" stroke="#93c5fd" stroke-width="1.5"/>
+  <path d="M 3 152 L 3 157 L 8 157" fill="none" stroke="#93c5fd" stroke-width="1.5"/>
+  <path d="M 72 157 L 77 157 L 77 152" fill="none" stroke="#93c5fd" stroke-width="1.5"/>
+
+  <!-- Sprite Graphic Silhouette -->
+  
+      <!-- Rocket Stage 3 Capsule -->
+      <path d="M 40 10 L 58 60 L 58 140 L 22 140 L 22 60 Z" fill="#0f172a" stroke="#93c5fd" stroke-width="2"/>
+      <ellipse cx="40" cy="65" rx="6" ry="12" fill="#93c5fd" fill-opacity="0.9"/>
+      <rect x="32" y="140" width="16" height="8" fill="#475569" stroke="#94a3b8" stroke-width="1"/>
+    
+
+  <!-- Placeholder Badge Tag -->
+  <rect x="2" y="149" width="76" height="9" fill="#93c5fd" rx="1"/>
+  <text x="40" y="156" fill="#000000" font-family="'Courier New', monospace" font-size="6.5" font-weight="900" text-anchor="middle" letter-spacing="0.5">
+    PLACEHOLDER
+  </text>
+</svg>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+================================================================================
+ASSET PLACEHOLDER SPECIFICATION
+Name: PORTRAIT_OPERATOR_SHOCK
+Purpose: Character portrait for Kyle Reno - shocked upon hearing the secret recipe signal.
+Recommended resolution: 512×512
+Aspect ratio: 1:1
+Format: PNG
+Background: Transparent
+Description: Kyle with wide eyes, mouth agape, hands touching his headphones in disbelief as static turns into words.
+Framing: Bust crop from chest up, dramatic expression lines.
+Additional Requirements: Expressive comic/manga sweat drop or shock mark.
+================================================================================
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#fbbf24" stroke-width="0.5" stroke-opacity="0.25"/>
+    </pattern>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#0e7490" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="640" fill="#0b0f19" fill-opacity="0.9" rx="8" stroke="#fbbf24" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect width="640" height="640" fill="url(#grid)" rx="6"/>
+
+  <!-- Corner tech brackets -->
+  <path d="M 12 28 L 12 12 L 28 12" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <path d="M 612 12 L 628 12 L 628 28" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <path d="M 12 612 L 12 628 L 28 628" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <path d="M 612 628 L 628 628 L 628 612" fill="none" stroke="#fbbf24" stroke-width="2"/>
+
+  <!-- Target crosshair in center -->
+  <circle cx="320" cy="320" r="36" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="6 4" stroke-opacity="0.6"/>
+  <line x1="274" y1="320" x2="366" y2="320" stroke="#fbbf24" stroke-width="1" stroke-opacity="0.4"/>
+  <line x1="320" y1="274" x2="320" y2="366" stroke="#fbbf24" stroke-width="1" stroke-opacity="0.4"/>
+
+  <!-- Header banner -->
+  <rect x="20" y="20" width="600" height="32" fill="url(#headerGrad)" rx="3" stroke="#fbbf24" stroke-width="1"/>
+  <text x="32" y="41" fill="#ffffff" font-family="'Courier New', monospace" font-size="13" font-weight="bold" letter-spacing="1">
+    [PLACEHOLDER] :: PORTRAIT_OPERATOR_SHOCK
+  </text>
+  <rect x="530" y="26" width="80" height="20" fill="#fbbf24" rx="2"/>
+  <text x="570" y="40" fill="#000000" font-family="'Courier New', monospace" font-size="10" font-weight="bold" text-anchor="middle">
+    512×512
+  </text>
+
+  <!-- Spec info card -->
+  <rect x="24" y="470" width="592" height="150" fill="#030712" fill-opacity="0.88" rx="4" stroke="#fbbf24" stroke-width="1" stroke-opacity="0.5"/>
+
+  <text x="36" y="490" fill="#fbbf24" font-family="'Courier New', monospace" font-size="11" font-weight="bold">
+    ASPECT RATIO: <tspan fill="#ffffff">1:1</tspan> | FORMAT: <tspan fill="#ffffff">PNG</tspan> | BG: <tspan fill="#ffffff">Transparent</tspan>
+  </text>
+
+  <text x="36" y="508" fill="#fbbf24" font-family="'Courier New', monospace" font-size="11" font-weight="bold">
+    PURPOSE:
+  </text>
+  <text x="96" y="508" fill="#94a3b8" font-family="'Courier New', monospace" font-size="10">
+    Character portrait for Kyle Reno - shocked upon hearing the secret recipe s
+  </text>
+
+  <text x="36" y="526" fill="#fbbf24" font-family="'Courier New', monospace" font-size="11" font-weight="bold">
+    DESC:
+  </text>
+  <text x="76" y="526" fill="#cbd5e1" font-family="'Courier New', monospace" font-size="9.5">
+    Kyle with wide eyes, mouth agape, hands touching his headphones in disbelief as stati
+  </text>
+  <text x="76" y="540" fill="#cbd5e1" font-family="'Courier New', monospace" font-size="9.5">
+    c turns into words.
+  </text>
+
+  <text x="36" y="560" fill="#fbbf24" font-family="'Courier New', monospace" font-size="10" font-weight="bold">
+    REQUIREMENTS:
+  </text>
+  <text x="36" y="574" fill="#94a3b8" font-family="'Courier New', monospace" font-size="9">
+    Framing: Bust crop from chest up, dramatic expression lines.. Expressive comic/manga sweat drop or shock mark.
+  </text>
+
+  <text x="320" y="604" fill="#fbbf24" font-family="'Courier New', monospace" font-size="9" text-anchor="middle" letter-spacing="2">
+    ── COSMOBYTE ASSET PIPELINE ── READY FOR PRODUCTION DROP-IN ──
+  </text>
+</svg>

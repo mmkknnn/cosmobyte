@@ -1,0 +1,18 @@
+SPACE_BACKGROUND
+
+Recommended resolution: 1920×1080
+Aspect ratio: 16:9
+Format: PNG
+Background: Opaque
+
+Purpose:
+Background for Scene 4 finale and Victory screen. Deep orbit of Earth.
+
+Description:
+Infinite cosmic void scattered with brilliant distant stars, subtle violet/cyan nebula dust, and the glowing blue curve of Earth.
+
+Framing:
+Standard
+
+Additional Requirements:
+Parallax-friendly starfield layers, realistic atmospheric glow around Earth limb, cosmic depth.

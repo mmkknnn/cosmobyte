@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+================================================================================
+ASSET PLACEHOLDER SPECIFICATION
+Name: SPRITE_ROCKET_STAGE2
+Purpose: Player controlled ship during Stage 2 after booster separation.
+Recommended resolution: 100×220
+Aspect ratio: 1:2.2
+Format: PNG
+Background: Transparent
+================================================================================
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 220" width="100" height="220">
+  <!-- Tech Bounding Box -->
+  <rect x="1" y="1" width="98" height="218" rx="4" fill="#030712" fill-opacity="0.8" stroke="#60a5fa" stroke-width="1" stroke-dasharray="4 2"/>
+
+  <!-- Corner Brackets -->
+  <path d="M 3 8 L 3 3 L 8 3" fill="none" stroke="#60a5fa" stroke-width="1.5"/>
+  <path d="M 92 3 L 97 3 L 97 8" fill="none" stroke="#60a5fa" stroke-width="1.5"/>
+  <path d="M 3 212 L 3 217 L 8 217" fill="none" stroke="#60a5fa" stroke-width="1.5"/>
+  <path d="M 92 217 L 97 217 L 97 212" fill="none" stroke="#60a5fa" stroke-width="1.5"/>
+
+  <!-- Sprite Graphic Silhouette -->
+  
+      <!-- Rocket Stage 2 Core -->
+      <path d="M 50 15 L 70 80 L 70 190 L 30 190 L 30 80 Z" fill="#0f172a" stroke="#60a5fa" stroke-width="2"/>
+      <ellipse cx="50" cy="85" rx="7" ry="14" fill="#60a5fa" fill-opacity="0.8"/>
+      <polygon points="30,150 12,192 30,188" fill="#ef4444" stroke="#f87171" stroke-width="1.5"/>
+      <polygon points="70,150 88,192 70,188" fill="#ef4444" stroke="#f87171" stroke-width="1.5"/>
+      <rect x="40" y="190" width="20" height="10" fill="#475569" stroke="#94a3b8" stroke-width="1"/>
+    
+
+  <!-- Placeholder Badge Tag -->
+  <rect x="2" y="209" width="96" height="9" fill="#60a5fa" rx="1"/>
+  <text x="50" y="216" fill="#000000" font-family="'Courier New', monospace" font-size="6.5" font-weight="900" text-anchor="middle" letter-spacing="0.5">
+    PLACEHOLDER
+  </text>
+</svg>

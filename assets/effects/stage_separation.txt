@@ -1,0 +1,12 @@
+EFFECT_STAGE_SEPARATION
+
+Recommended resolution: 160×160
+Aspect ratio: 1:1
+Format: SVG
+Background: Transparent
+
+Purpose:
+Flash and jettison effect when a rocket stage detaches.
+
+Description:
+Central flash, two shock rings, four jettisoned clamps and a dispersing gas cloud.

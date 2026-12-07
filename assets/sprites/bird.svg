@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+================================================================================
+ASSET PLACEHOLDER SPECIFICATION
+Name: SPRITE_ATMOSPHERIC_BIRD
+Purpose: Horizontal flying obstacle in atmospheric layer (Stage 1).
+Recommended resolution: 64×64
+Aspect ratio: 1:1
+Format: PNG
+Background: Transparent
+================================================================================
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Tech Bounding Box -->
+  <rect x="1" y="1" width="62" height="62" rx="4" fill="#030712" fill-opacity="0.8" stroke="#facc15" stroke-width="1" stroke-dasharray="4 2"/>
+
+  <!-- Corner Brackets -->
+  <path d="M 3 8 L 3 3 L 8 3" fill="none" stroke="#facc15" stroke-width="1.5"/>
+  <path d="M 56 3 L 61 3 L 61 8" fill="none" stroke="#facc15" stroke-width="1.5"/>
+  <path d="M 3 56 L 3 61 L 8 61" fill="none" stroke="#facc15" stroke-width="1.5"/>
+  <path d="M 56 61 L 61 61 L 61 56" fill="none" stroke="#facc15" stroke-width="1.5"/>
+
+  <!-- Sprite Graphic Silhouette -->
+  
+      <!-- Cyber Bird Silhouette -->
+      <ellipse cx="32" cy="36" rx="16" ry="8" fill="#854d0e" stroke="#facc15" stroke-width="2"/>
+      <!-- Flapping wings -->
+      <polygon points="26,34 22,10 38,34" fill="#facc15" stroke="#eab308" stroke-width="1.5"/>
+      <polygon points="38,36 48,34 40,42" fill="#eab308"/>
+      <!-- Beak & Eye -->
+      <polygon points="46,34 56,36 46,39" fill="#f97316"/>
+      <circle cx="43" cy="34" r="2.5" fill="#ef4444"/>
+    
+
+  <!-- Placeholder Badge Tag -->
+  <rect x="2" y="53" width="60" height="9" fill="#facc15" rx="1"/>
+  <text x="32" y="60" fill="#000000" font-family="'Courier New', monospace" font-size="6.5" font-weight="900" text-anchor="middle" letter-spacing="0.5">
+    PLACEHOLDER
+  </text>
+</svg>

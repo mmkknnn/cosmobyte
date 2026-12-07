@@ -1,0 +1,12 @@
+EFFECT_ENGINE_FIRE
+
+Recommended resolution: 64×128
+Aspect ratio: 1:2
+Format: SVG
+Background: Transparent
+
+Purpose:
+Looping plasma thruster flame under the rocket nozzle.
+
+Description:
+Cyan plasma plume with bright core and side flicker tongues. Top center on the nozzle.

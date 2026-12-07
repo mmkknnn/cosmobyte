@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- PLACEHOLDER: SPRITE_ENEMY_PIRATE_DRONE -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="1" y="1" width="62" height="62" rx="4" fill="#030712" fill-opacity="0.8" stroke="#ef4444" stroke-width="1" stroke-dasharray="3 2"/>
+  
+      <!-- Enemy Pirate Drone (Top-down) -->
+      <polygon points="32,56 14,14 32,24 50,14" fill="#1f1315" stroke="#ef4444" stroke-width="2"/>
+      <circle cx="32" cy="30" r="6" fill="#ef4444" stroke="#fca5a5" stroke-width="1.5"/>
+      <!-- Dual Red Plasma Emitters -->
+      <rect x="16" y="10" width="4" height="10" fill="#f87171"/>
+      <rect x="44" y="10" width="4" height="10" fill="#f87171"/>
+      <polygon points="28,20 36,20 32,8" fill="#ea580c"/>
+    
+  <rect x="2" y="55" width="60" height="7" fill="#ef4444" rx="1"/>
+  <text x="32" y="60.5" fill="#000000" font-family="'Courier New', monospace" font-size="5.5" font-weight="900" text-anchor="middle">
+    PLACEHOLDER
+  </text>
+</svg>

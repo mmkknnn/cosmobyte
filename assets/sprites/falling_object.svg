@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+================================================================================
+ASSET PLACEHOLDER SPECIFICATION
+Name: SPRITE_FALLING_DEBRIS
+Purpose: Vertical falling obstacle in arcade minigame (debris, meteors).
+Recommended resolution: 64×64
+Aspect ratio: 1:1
+Format: PNG
+Background: Transparent
+================================================================================
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Tech Bounding Box -->
+  <rect x="1" y="1" width="62" height="62" rx="4" fill="#030712" fill-opacity="0.8" stroke="#f87171" stroke-width="1" stroke-dasharray="4 2"/>
+
+  <!-- Corner Brackets -->
+  <path d="M 3 8 L 3 3 L 8 3" fill="none" stroke="#f87171" stroke-width="1.5"/>
+  <path d="M 56 3 L 61 3 L 61 8" fill="none" stroke="#f87171" stroke-width="1.5"/>
+  <path d="M 3 56 L 3 61 L 8 61" fill="none" stroke="#f87171" stroke-width="1.5"/>
+  <path d="M 56 61 L 61 61 L 61 56" fill="none" stroke="#f87171" stroke-width="1.5"/>
+
+  <!-- Sprite Graphic Silhouette -->
+  
+      <!-- Meteorite / Space Debris -->
+      <polygon points="32,6 50,14 58,34 48,54 24,58 10,42 12,18" fill="#7f1d1d" stroke="#f87171" stroke-width="2"/>
+      <!-- Glowing Craters -->
+      <circle cx="28" cy="24" r="5" fill="#ef4444" stroke="#fca5a5" stroke-width="1"/>
+      <circle cx="42" cy="38" r="4" fill="#ea580c" stroke="#fdba74" stroke-width="1"/>
+      <circle cx="24" cy="44" r="3" fill="#f97316"/>
+    
+
+  <!-- Placeholder Badge Tag -->
+  <rect x="2" y="53" width="60" height="9" fill="#f87171" rx="1"/>
+  <text x="32" y="60" fill="#000000" font-family="'Courier New', monospace" font-size="6.5" font-weight="900" text-anchor="middle" letter-spacing="0.5">
+    PLACEHOLDER
+  </text>
+</svg>

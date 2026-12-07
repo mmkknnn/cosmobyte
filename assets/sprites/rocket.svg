@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+================================================================================
+ASSET PLACEHOLDER SPECIFICATION
+Name: SPRITE_ROCKET_STAGE1
+Purpose: Player controlled ship during Stage 1 ascent in the arcade minigame.
+Recommended resolution: 128×256
+Aspect ratio: 1:2
+Format: PNG
+Background: Transparent
+================================================================================
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 256" width="128" height="256">
+  <!-- Tech Bounding Box -->
+  <rect x="1" y="1" width="126" height="254" rx="4" fill="#030712" fill-opacity="0.8" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4 2"/>
+
+  <!-- Corner Brackets -->
+  <path d="M 3 8 L 3 3 L 8 3" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <path d="M 120 3 L 125 3 L 125 8" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <path d="M 3 248 L 3 253 L 8 253" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <path d="M 120 253 L 125 253 L 125 248" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+
+  <!-- Sprite Graphic Silhouette -->
+  
+      <!-- Rocket Stage 1 Wireframe & Silhouette -->
+      <!-- Side Boosters -->
+      <rect x="12" y="90" width="22" height="130" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+      <path d="M 12 90 Q 23 60 34 90 Z" fill="#0284c7" stroke="#38bdf8" stroke-width="2"/>
+      <rect x="94" y="90" width="22" height="130" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+      <path d="M 94 90 Q 105 60 116 90 Z" fill="#0284c7" stroke="#38bdf8" stroke-width="2"/>
+
+      <!-- Center Fuselage -->
+      <path d="M 64 15 L 86 90 L 86 220 L 42 220 L 42 90 Z" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5"/>
+      <!-- Cockpit Window -->
+      <ellipse cx="64" cy="95" rx="8" ry="16" fill="#38bdf8" fill-opacity="0.8"/>
+      <!-- Fins -->
+      <polygon points="42,180 18,225 42,220" fill="#ef4444" stroke="#f87171" stroke-width="1.5"/>
+      <polygon points="86,180 110,225 86,220" fill="#ef4444" stroke="#f87171" stroke-width="1.5"/>
+      <!-- Thrust nozzle -->
+      <rect x="52" y="220" width="24" height="12" fill="#475569" stroke="#94a3b8" stroke-width="1"/>
+    
+
+  <!-- Placeholder Badge Tag -->
+  <rect x="2" y="245" width="124" height="9" fill="#38bdf8" rx="1"/>
+  <text x="64" y="252" fill="#000000" font-family="'Courier New', monospace" font-size="6.5" font-weight="900" text-anchor="middle" letter-spacing="0.5">
+    PLACEHOLDER
+  </text>
+</svg>

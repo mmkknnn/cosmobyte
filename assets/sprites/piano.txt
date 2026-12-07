@@ -1,0 +1,18 @@
+SPRITE_FALLING_PIANO
+
+Recommended resolution: 64×64
+Aspect ratio: 1:1
+Format: PNG
+Background: Transparent
+
+Purpose:
+Surprise / comedic falling obstacle (Cosmic Grand Piano).
+
+Description:
+Grand piano tumbling through orbit with keyboard, open wing lid, and music notes.
+
+Framing:
+Dynamic tumble perspective.
+
+Additional Requirements:
+Pixel-art grand piano silhouette with clear boundary.

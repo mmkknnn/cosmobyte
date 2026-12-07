@@ -1,0 +1,18 @@
+PORTRAIT_BOSS_PROUD
+
+Recommended resolution: 512×512
+Aspect ratio: 1:1
+Format: PNG
+Background: Transparent
+
+Purpose:
+Character portrait for Arthur Vance - approving the assembled expedition.
+
+Description:
+Arthur smiling with deep satisfaction, nodding with respect to the five volunteers.
+
+Framing:
+Bust crop, calm noble expression.
+
+Additional Requirements:
+Subtle lens flare on cybernetic monocle.

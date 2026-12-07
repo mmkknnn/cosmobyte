@@ -1,0 +1,321 @@
+.scene-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #030712;
+}
+
+.scene-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.85) contrast(1.1);
+}
+
+.radio-room-ambient {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 65%, rgba(6, 182, 212, 0.18) 0%, rgba(3, 7, 18, 0.7) 70%, #030712 100%);
+  pointer-events: none;
+}
+
+/* Oscilloscope & Monitor Bank Overlay */
+.monitor-bank-overlay {
+  position: absolute;
+  top: 72px;
+  right: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 20;
+}
+
+.crt-terminal {
+  width: 380px;
+  background: rgba(11, 15, 25, 0.9);
+  border: 2px solid #0891b2;
+  border-radius: 6px;
+  padding: 12px;
+  box-shadow: 0 0 20px rgba(8, 145, 178, 0.3);
+  transition: all 0.3s ease;
+}
+
+.crt-terminal.signal-detected {
+  border-color: #f59e0b;
+  box-shadow: 0 0 30px rgba(245, 158, 11, 0.4);
+}
+
+.terminal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: 'Courier New', monospace;
+  font-size: 11px;
+  font-weight: bold;
+  color: #38bdf8;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.3);
+  padding-bottom: 6px;
+  margin-bottom: 8px;
+}
+
+.terminal-icon {
+  margin-right: 6px;
+}
+
+.signal-badge {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #f59e0b;
+  background: rgba(245, 158, 11, 0.15);
+  padding: 1px 6px;
+  border-radius: 2px;
+  font-size: 10px;
+  animation: pulseSignal 0.8s infinite alternate;
+}
+
+.oscilloscope-screen {
+  position: relative;
+  height: 90px;
+  background: #02131e;
+  border: 1px solid #164e63;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 6px 10px;
+}
+
+.waveform-line {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #22d3ee;
+  box-shadow: 0 0 8px #22d3ee;
+}
+
+.waveform-line.idle {
+  animation: waveformIdle 2s ease-in-out infinite;
+}
+
+.waveform-line.active {
+  background: #facc15;
+  box-shadow: 0 0 12px #facc15;
+  animation: waveformActive 0.25s linear infinite;
+}
+
+.frequency-readout {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-family: 'Courier New', monospace;
+  font-size: 10px;
+  color: #67e8f9;
+  z-index: 2;
+  margin-top: 36px;
+}
+
+/* Status Rack */
+.status-rack {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  border-radius: 4px;
+  padding: 6px 12px;
+  font-family: 'Courier New', monospace;
+  font-size: 10px;
+  color: #94a3b8;
+}
+
+.rack-unit {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.rack-leds {
+  display: flex;
+  gap: 6px;
+}
+
+.led {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.led.green { background: #22c55e; }
+.led.cyan { background: #06b6d4; }
+.led.orange { background: #f97316; }
+.led.red { background: #ef4444; }
+
+.led.blink { animation: ledBlink 1s infinite alternate; }
+.led.blink-fast { animation: ledBlink 0.3s infinite alternate; }
+.led.blink-urgent { animation: ledBlink 0.15s infinite alternate; }
+
+/* Operator Actor Zone */
+.operator-actor-zone {
+  position: absolute;
+  bottom: 180px;
+  left: 36%;
+  width: 240px;
+  height: 200px;
+  pointer-events: none;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.operator-actor-zone.listening {
+  transform: scale(1.05);
+}
+
+.operator-actor-zone.panic {
+  transform: translateY(-20px) scale(1.1);
+}
+
+.operator-actor-zone.leaving {
+  transform: translateX(-400px) translateY(-30px);
+  opacity: 0;
+  transition: all 0.6s ease-in;
+}
+
+.operator-desk {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.terminal-glow {
+  position: absolute;
+  top: 30px;
+  left: 20px;
+  width: 140px;
+  height: 90px;
+  background: radial-gradient(circle, rgba(34, 211, 238, 0.4) 0%, transparent 80%);
+  filter: blur(12px);
+  animation: monitorFlicker 4s infinite alternate;
+}
+
+.operator-figure {
+  position: absolute;
+  bottom: 0;
+  left: 40px;
+  width: 80px;
+  height: 130px;
+  background: #081a2f;
+  border-radius: 40px 40px 0 0;
+  border: 2px solid #0e7490;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.9);
+}
+
+.operator-headphone-led {
+  position: absolute;
+  top: 25px;
+  right: -5px;
+  width: 6px;
+  height: 6px;
+  background: #38bdf8;
+  border-radius: 50%;
+  box-shadow: 0 0 6px #38bdf8;
+  animation: ledBlink 1.2s infinite;
+}
+
+/* Title Splash Screen */
+.title-splash-overlay {
+  position: absolute;
+  inset: 0;
+  background: #030712;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  animation: splashFadeIn 0.8s ease-out forwards;
+}
+
+.splash-card {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+}
+
+.splash-subtitle {
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  color: #38bdf8;
+  margin-bottom: 12px;
+}
+
+.splash-title {
+  font-family: 'Courier New', monospace;
+  font-size: 80px;
+  font-weight: 900;
+  letter-spacing: 12px;
+  color: #ffffff;
+  margin: 0;
+  text-shadow:
+    0 0 30px rgba(56, 189, 248, 0.8),
+    0 0 60px rgba(56, 189, 248, 0.4);
+  animation: titleGlow 2s infinite alternate;
+}
+
+.splash-divider {
+  width: 280px;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #38bdf8, transparent);
+  margin: 20px 0;
+}
+
+.splash-caption {
+  font-family: 'Courier New', monospace;
+  font-size: 16px;
+  color: #cbd5e1;
+  letter-spacing: 2px;
+}
+
+@keyframes pulseSignal {
+  from { opacity: 0.6; }
+  to { opacity: 1; }
+}
+
+@keyframes waveformIdle {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(3); }
+}
+
+@keyframes waveformActive {
+  0% { transform: scaleY(2) translateY(-4px); }
+  50% { transform: scaleY(14) translateY(2px); }
+  100% { transform: scaleY(4) translateY(-2px); }
+}
+
+@keyframes ledBlink {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+
+@keyframes monitorFlicker {
+  0%, 100% { opacity: 0.8; }
+  30% { opacity: 0.95; }
+  70% { opacity: 0.75; }
+}
+
+@keyframes splashFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes titleGlow {
+  from { text-shadow: 0 0 30px rgba(56, 189, 248, 0.6); }
+  to { text-shadow: 0 0 50px rgba(56, 189, 248, 1), 0 0 90px rgba(56, 189, 248, 0.5); }
+}

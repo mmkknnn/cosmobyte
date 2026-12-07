@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+================================================================================
+ASSET PLACEHOLDER SPECIFICATION
+Name: UI_JRPG_DIALOGUE_PANEL
+Purpose: JRPG / VA-11 Hall-A style dialogue border frame.
+Recommended resolution: 1180×200
+Aspect ratio: 5.9:1
+Format: PNG
+Background: Transparent
+Description: Dark semi-transparent panel with dual-tone cybernetic border, neon corner notches, and portrait docking port.
+Framing: Full-width bottom anchored panel frame.
+Additional Requirements: Supports 9-slice / slice scaling.
+================================================================================
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 108" width="640" height="108">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#38bdf8" stroke-width="0.5" stroke-opacity="0.25"/>
+    </pattern>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="108" fill="#0b0f19" fill-opacity="0.9" rx="8" stroke="#38bdf8" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect width="640" height="108" fill="url(#grid)" rx="6"/>
+
+  <!-- Corner tech brackets -->
+  <path d="M 12 28 L 12 12 L 28 12" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <path d="M 612 12 L 628 12 L 628 28" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <path d="M 12 80 L 12 96 L 28 96" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <path d="M 612 96 L 628 96 L 628 80" fill="none" stroke="#38bdf8" stroke-width="2"/>
+
+  <!-- Target crosshair in center -->
+  <circle cx="320" cy="54" r="36" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6 4" stroke-opacity="0.6"/>
+  <line x1="274" y1="54" x2="366" y2="54" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.4"/>
+  <line x1="320" y1="8" x2="320" y2="100" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.4"/>
+
+  <!-- Header banner -->
+  <rect x="20" y="20" width="600" height="32" fill="url(#headerGrad)" rx="3" stroke="#38bdf8" stroke-width="1"/>
+  <text x="32" y="41" fill="#ffffff" font-family="'Courier New', monospace" font-size="13" font-weight="bold" letter-spacing="1">
+    [PLACEHOLDER] :: UI_JRPG_DIALOGUE_PANEL
+  </text>
+  <rect x="530" y="26" width="80" height="20" fill="#38bdf8" rx="2"/>
+  <text x="570" y="40" fill="#000000" font-family="'Courier New', monospace" font-size="10" font-weight="bold" text-anchor="middle">
+    1180×200
+  </text>
+
+  <!-- Spec info card -->
+  <rect x="24" y="65" width="592" height="150" fill="#030712" fill-opacity="0.88" rx="4" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.5"/>
+
+  <text x="36" y="85" fill="#38bdf8" font-family="'Courier New', monospace" font-size="11" font-weight="bold">
+    ASPECT RATIO: <tspan fill="#ffffff">5.9:1</tspan> | FORMAT: <tspan fill="#ffffff">PNG</tspan> | BG: <tspan fill="#ffffff">Transparent</tspan>
+  </text>
+
+  <text x="36" y="103" fill="#38bdf8" font-family="'Courier New', monospace" font-size="11" font-weight="bold">
+    PURPOSE:
+  </text>
+  <text x="96" y="103" fill="#94a3b8" font-family="'Courier New', monospace" font-size="10">
+    JRPG / VA-11 Hall-A style dialogue border frame.
+  </text>
+
+  <text x="36" y="121" fill="#38bdf8" font-family="'Courier New', monospace" font-size="11" font-weight="bold">
+    DESC:
+  </text>
+  <text x="76" y="121" fill="#cbd5e1" font-family="'Courier New', monospace" font-size="9.5">
+    Dark semi-transparent panel with dual-tone cybernetic border, neon corner notches, an
+  </text>
+  <text x="76" y="135" fill="#cbd5e1" font-family="'Courier New', monospace" font-size="9.5">
+    d portrait docking port.
+  </text>
+
+  <text x="36" y="155" fill="#38bdf8" font-family="'Courier New', monospace" font-size="10" font-weight="bold">
+    REQUIREMENTS:
+  </text>
+  <text x="36" y="169" fill="#94a3b8" font-family="'Courier New', monospace" font-size="9">
+    Framing: Full-width bottom anchored panel frame.. Supports 9-slice / slice scaling.
+  </text>
+
+  <text x="320" y="199" fill="#38bdf8" font-family="'Courier New', monospace" font-size="9" text-anchor="middle" letter-spacing="2">
+    ── COSMOBYTE ASSET PIPELINE ── READY FOR PRODUCTION DROP-IN ──
+  </text>
+</svg>

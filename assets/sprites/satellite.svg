@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+================================================================================
+ASSET PLACEHOLDER SPECIFICATION
+Name: SPRITE_FALLING_SATELLITE
+Purpose: Orbital debris obstacle (Decommissioned Satellite).
+Recommended resolution: 64×64
+Aspect ratio: 1:1
+Format: PNG
+Background: Transparent
+================================================================================
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Tech Bounding Box -->
+  <rect x="1" y="1" width="62" height="62" rx="4" fill="#030712" fill-opacity="0.8" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4 2"/>
+
+  <!-- Corner Brackets -->
+  <path d="M 3 8 L 3 3 L 8 3" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <path d="M 56 3 L 61 3 L 61 8" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <path d="M 3 56 L 3 61 L 8 61" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <path d="M 56 61 L 61 61 L 61 56" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+
+  <!-- Sprite Graphic Silhouette -->
+  
+      <!-- Satellite Main Module -->
+      <rect x="24" y="24" width="16" height="16" rx="2" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+      <!-- Dual Solar Panels -->
+      <rect x="4" y="26" width="16" height="12" fill="#0284c7" stroke="#38bdf8" stroke-width="1.5"/>
+      <line x1="12" y1="26" x2="12" y2="38" stroke="#38bdf8" stroke-width="1"/>
+      <rect x="44" y="26" width="16" height="12" fill="#0284c7" stroke="#38bdf8" stroke-width="1.5"/>
+      <line x1="52" y1="26" x2="52" y2="38" stroke="#38bdf8" stroke-width="1"/>
+      <!-- Antenna dish -->
+      <circle cx="32" cy="18" r="4" fill="#38bdf8"/>
+      <line x1="32" y1="24" x2="32" y2="18" stroke="#38bdf8" stroke-width="1.5"/>
+    
+
+  <!-- Placeholder Badge Tag -->
+  <rect x="2" y="53" width="60" height="9" fill="#38bdf8" rx="1"/>
+  <text x="32" y="60" fill="#000000" font-family="'Courier New', monospace" font-size="6.5" font-weight="900" text-anchor="middle" letter-spacing="0.5">
+    PLACEHOLDER
+  </text>
+</svg>

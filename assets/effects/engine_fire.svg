@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+================================================================================
+ASSET PLACEHOLDER SPECIFICATION
+Name: EFFECT_ENGINE_FIRE
+Purpose: Looping plasma thruster flame drawn under the rocket nozzle.
+Recommended resolution: 64×128
+Aspect ratio: 1:2
+Format: SVG (vector, scalable)
+Background: Transparent
+Description: Cyan plasma plume: wide translucent outer flame, brighter mid flame and white-hot core, with side flicker tongues.
+Framing: Top edge sits at the nozzle. The flame points down.
+Usage notes: Place the top center on the nozzle position. Scale the height to match the thrust; animate with opacity pulse 0.8–1.0.
+================================================================================
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 128" width="64" height="128">
+  <defs>
+    <linearGradient id="fireOuter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bae6fd" stop-opacity="0.95"/>
+      <stop offset="0.5" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#1e3a8a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fireMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="0.6" stop-color="#7dd3fc" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#0284c7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fireCore" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e0f2fe" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="0" width="24" height="4" rx="1" fill="#334155"/>
+  <path d="M20 4 C16 40 12 72 32 126 C52 72 48 40 44 4 Z" fill="url(#fireOuter)"/>
+  <path d="M24 4 C23 36 22 60 32 106 C42 60 41 36 40 4 Z" fill="url(#fireMid)"/>
+  <path d="M28 4 C28 24 28 40 32 66 C36 40 36 24 36 4 Z" fill="url(#fireCore)"/>
+  <path d="M16 36 C12 52 14 64 20 74 C18 62 18 50 20 40 Z" fill="#38bdf8" fill-opacity="0.45"/>
+  <path d="M48 36 C52 52 50 64 44 74 C46 62 46 50 44 40 Z" fill="#38bdf8" fill-opacity="0.45"/>
+</svg>

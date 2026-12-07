@@ -1,0 +1,357 @@
+.scene3-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.cockpit-ambient {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 60%, rgba(30, 58, 138, 0.25) 0%, rgba(15, 23, 42, 0.7) 65%, #030712 100%);
+  pointer-events: none;
+}
+
+/* Screen Shake on Ignition */
+.screen-shake {
+  animation: shakeCockpit 0.12s infinite;
+}
+
+/* Telemetry Cluster */
+.cockpit-telemetry-cluster {
+  position: absolute;
+  top: 72px;
+  left: 40px;
+  display: flex;
+  gap: 16px;
+  z-index: 20;
+}
+
+.telemetry-gauge-card {
+  width: 220px;
+  background: rgba(11, 15, 25, 0.9);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  border-radius: 6px;
+  padding: 10px 14px;
+}
+
+.gauge-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Courier New', monospace;
+  font-size: 10px;
+  font-weight: bold;
+  color: #94a3b8;
+}
+
+.gauge-value {
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  font-weight: 900;
+  color: #ffffff;
+  margin: 4px 0;
+}
+
+.gauge-bar {
+  width: 100%;
+  height: 6px;
+  background: #0f172a;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.gauge-bar-fill {
+  height: 100%;
+  background: #38bdf8;
+  transition: width 0.3s ease;
+}
+
+.gauge-bar-fill.flame {
+  background: linear-gradient(90deg, #ea580c, #facc15);
+}
+
+.gauge-bar-fill.max {
+  animation: barPulse 0.4s infinite alternate;
+}
+
+/* Launch Control Interface */
+.launch-control-interface {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 30;
+  gap: 28px;
+  animation: fadeInLaunch 0.4s ease-out;
+}
+
+.countdown-display-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(11, 15, 25, 0.9);
+  border: 2px solid #38bdf8;
+  border-radius: 12px;
+  padding: 16px 36px;
+  box-shadow: 0 0 30px rgba(56, 189, 248, 0.3);
+}
+
+.countdown-label {
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  font-weight: bold;
+  color: #94a3b8;
+  letter-spacing: 2px;
+}
+
+.countdown-number {
+  font-family: 'Courier New', monospace;
+  font-size: 82px;
+  font-weight: 900;
+  color: #38bdf8;
+  line-height: 1;
+  margin: 6px 0;
+  text-shadow: 0 0 20px rgba(56, 189, 248, 0.7);
+}
+
+.countdown-number.critical {
+  color: #ef4444;
+  text-shadow: 0 0 30px rgba(239, 68, 68, 0.9);
+  animation: pulseCritical 0.5s infinite alternate;
+}
+
+.countdown-hint {
+  font-family: 'Courier New', monospace;
+  font-size: 11px;
+  color: #cbd5e1;
+  letter-spacing: 1px;
+}
+
+/* Big Launch Button */
+.launch-button-housing {
+  background: #1e1b4b;
+  border: 3px solid #f97316;
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.9), 0 0 25px rgba(249, 115, 22, 0.4);
+  position: relative;
+  overflow: hidden;
+}
+
+.safety-hazard-stripes {
+  height: 8px;
+  background: repeating-linear-gradient(
+    45deg,
+    #facc15,
+    #facc15 10px,
+    #000000 10px,
+    #000000 20px
+  );
+  border-radius: 2px;
+}
+
+.safety-hazard-stripes.top { margin-bottom: 12px; }
+.safety-hazard-stripes.bottom { margin-top: 12px; }
+
+.big-launch-button {
+  width: 320px;
+  height: 100px;
+  background: radial-gradient(circle at center, #dc2626 0%, #991b1b 100%);
+  border: 3px solid #f87171;
+  border-radius: 8px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(220, 38, 38, 0.6), inset 0 2px 10px rgba(255, 255, 255, 0.4);
+  transition: transform 0.1s, box-shadow 0.1s;
+  position: relative;
+  overflow: hidden;
+}
+
+.big-launch-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 35px rgba(220, 38, 38, 0.9);
+  border-color: #fecaca;
+}
+
+.big-launch-button.pressed {
+  transform: translateY(4px);
+  box-shadow: 0 2px 10px rgba(220, 38, 38, 0.4);
+  background: #7f1d1d;
+}
+
+.btn-flame-icon {
+  color: #fef08a;
+  animation: flameFlicker 0.6s infinite alternate;
+}
+
+.launch-btn-text {
+  font-family: 'Courier New', monospace;
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-top: 2px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.launch-btn-sub {
+  font-family: 'Courier New', monospace;
+  font-size: 11px;
+  color: #fecaca;
+  letter-spacing: 1px;
+}
+
+/* Ignition Overlay */
+.ignition-blast-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(249, 115, 22, 0.6) 0%, rgba(220, 38, 38, 0.85) 60%, #030712 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+  animation: blastFadeIn 0.3s ease-out;
+}
+
+.blast-flare {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, #ffffff 0%, #facc15 40%, transparent 70%);
+  filter: blur(40px);
+  animation: pulseFlare 0.8s infinite alternate;
+}
+
+.ignition-banner {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ignition-fire-icon {
+  color: #facc15;
+  margin-bottom: 12px;
+  animation: flameFlicker 0.2s infinite;
+}
+
+.ignition-text {
+  font-family: 'Courier New', monospace;
+  font-size: 52px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  color: #ffffff;
+  margin: 0;
+  text-shadow: 0 0 30px #f97316;
+}
+
+.ignition-sub {
+  font-family: 'Courier New', monospace;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fed7aa;
+  letter-spacing: 3px;
+  margin-top: 8px;
+}
+
+/* Launch Missed Alert */
+.launch-missed-alert {
+  position: absolute;
+  top: 140px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(15, 23, 42, 0.95);
+  border: 2px solid #ef4444;
+  border-radius: 8px;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  z-index: 35;
+  box-shadow: 0 0 30px rgba(239, 68, 68, 0.4);
+}
+
+.missed-text-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.missed-title {
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  font-weight: 900;
+  color: #ef4444;
+  letter-spacing: 1px;
+}
+
+.missed-sub {
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  color: #cbd5e1;
+}
+
+.retry-launch-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #38bdf8;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  color: #030712;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.retry-launch-btn:hover {
+  transform: scale(1.05);
+}
+
+@keyframes shakeCockpit {
+  0% { transform: translate(1px, 1px) rotate(0deg); }
+  25% { transform: translate(-2px, -1px) rotate(-0.5deg); }
+  50% { transform: translate(-1px, 2px) rotate(0.5deg); }
+  75% { transform: translate(2px, 1px) rotate(0deg); }
+  100% { transform: translate(1px, -2px) rotate(-0.5deg); }
+}
+
+@keyframes pulseCritical {
+  from { transform: scale(1); }
+  to { transform: scale(1.08); }
+}
+
+@keyframes flameFlicker {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.15); }
+}
+
+@keyframes blastFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pulseFlare {
+  from { transform: scale(0.9); }
+  to { transform: scale(1.2); }
+}
+
+@keyframes barPulse {
+  from { filter: brightness(1); }
+  to { filter: brightness(1.4); }
+}
+
+@keyframes fadeInLaunch {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}

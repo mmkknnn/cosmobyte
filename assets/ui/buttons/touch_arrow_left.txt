@@ -1,0 +1,18 @@
+UI_TOUCH_BUTTON_LEFT
+
+Recommended resolution: 96×96
+Aspect ratio: 1:1
+Format: PNG
+Background: Transparent
+
+Purpose:
+On-screen touch navigation button for left movement.
+
+Description:
+Semi-transparent touch d-pad button with glowing left chevron icon.
+
+Framing:
+1:1 square button badge.
+
+Additional Requirements:
+High visibility against dark canvas background.

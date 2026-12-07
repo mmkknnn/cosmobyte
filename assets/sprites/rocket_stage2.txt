@@ -1,0 +1,18 @@
+SPRITE_ROCKET_STAGE2
+
+Recommended resolution: 100×220
+Aspect ratio: 1:2.2
+Format: PNG
+Background: Transparent
+
+Purpose:
+Player controlled ship during Stage 2 after booster separation.
+
+Description:
+Slimmed down core stage of CosmoByte-1, streamlined aero-hull with glowing ion vector thrusters.
+
+Framing:
+Vertical upward alignment, center pivot.
+
+Additional Requirements:
+High-contrast cockpit canopy pixel art.

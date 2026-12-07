@@ -1,0 +1,18 @@
+ROCKET_INTERIOR_BACKGROUND
+
+Recommended resolution: 1920×1080
+Aspect ratio: 16:9
+Format: PNG
+Background: Opaque
+
+Purpose:
+Background for Scene 3 (Launch Countdown). CosmoByte-1 command bridge.
+
+Description:
+Intricate command cockpit of the CosmoByte-1 expedition rocket. Multiple flight consoles, HUD visors, emergency launch lever.
+
+Framing:
+Standard
+
+Additional Requirements:
+Sci-fi instrumentation, amber warning lamps, panoramic reinforced canopy showing the sky/launch gantry outside.

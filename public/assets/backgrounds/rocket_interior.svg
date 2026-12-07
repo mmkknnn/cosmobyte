@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+================================================================================
+ASSET PLACEHOLDER SPECIFICATION
+Name: ROCKET_INTERIOR_BACKGROUND
+Purpose: Background for Scene 3 (Launch Countdown). CosmoByte-1 command bridge.
+Recommended resolution: 1920×1080
+Aspect ratio: 16:9
+Format: PNG
+Background: Opaque
+Description: Intricate command cockpit of the CosmoByte-1 expedition rocket. Multiple flight consoles, HUD visors, emergency launch lever.
+Framing: Standard
+Additional Requirements: Sci-fi instrumentation, amber warning lamps, panoramic reinforced canopy showing the sky/launch gantry outside.
+================================================================================
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#f97316" stroke-width="0.5" stroke-opacity="0.25"/>
+    </pattern>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#172554" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="360" fill="#172554" rx="4" stroke="#f97316" stroke-width="3"/>
+  <rect width="640" height="360" fill="url(#grid)" rx="6"/>
+
+  <!-- Corner tech brackets -->
+  <path d="M 12 28 L 12 12 L 28 12" fill="none" stroke="#f97316" stroke-width="2"/>
+  <path d="M 612 12 L 628 12 L 628 28" fill="none" stroke="#f97316" stroke-width="2"/>
+  <path d="M 12 332 L 12 348 L 28 348" fill="none" stroke="#f97316" stroke-width="2"/>
+  <path d="M 612 348 L 628 348 L 628 332" fill="none" stroke="#f97316" stroke-width="2"/>
+
+  <!-- Target crosshair in center -->
+  <circle cx="320" cy="180" r="36" fill="none" stroke="#f97316" stroke-width="1.5" stroke-dasharray="6 4" stroke-opacity="0.6"/>
+  <line x1="274" y1="180" x2="366" y2="180" stroke="#f97316" stroke-width="1" stroke-opacity="0.4"/>
+  <line x1="320" y1="134" x2="320" y2="226" stroke="#f97316" stroke-width="1" stroke-opacity="0.4"/>
+
+  <!-- Header banner -->
+  <rect x="20" y="20" width="600" height="32" fill="url(#headerGrad)" rx="3" stroke="#f97316" stroke-width="1"/>
+  <text x="32" y="41" fill="#ffffff" font-family="'Courier New', monospace" font-size="13" font-weight="bold" letter-spacing="1">
+    [PLACEHOLDER] :: ROCKET_INTERIOR_BACKGROUND
+  </text>
+  <rect x="530" y="26" width="80" height="20" fill="#f97316" rx="2"/>
+  <text x="570" y="40" fill="#000000" font-family="'Courier New', monospace" font-size="10" font-weight="bold" text-anchor="middle">
+    1920×1080
+  </text>
+
+  <!-- Spec info card -->
+  <rect x="24" y="190" width="592" height="150" fill="#030712" fill-opacity="0.88" rx="4" stroke="#f97316" stroke-width="1" stroke-opacity="0.5"/>
+
+  <text x="36" y="210" fill="#f97316" font-family="'Courier New', monospace" font-size="11" font-weight="bold">
+    ASPECT RATIO: <tspan fill="#ffffff">16:9</tspan> | FORMAT: <tspan fill="#ffffff">PNG</tspan> | BG: <tspan fill="#ffffff">Opaque</tspan>
+  </text>
+
+  <text x="36" y="228" fill="#f97316" font-family="'Courier New', monospace" font-size="11" font-weight="bold">
+    PURPOSE:
+  </text>
+  <text x="96" y="228" fill="#94a3b8" font-family="'Courier New', monospace" font-size="10">
+    Background for Scene 3 (Launch Countdown). CosmoByte-1 command bridge.
+  </text>
+
+  <text x="36" y="246" fill="#f97316" font-family="'Courier New', monospace" font-size="11" font-weight="bold">
+    DESC:
+  </text>
+  <text x="76" y="246" fill="#cbd5e1" font-family="'Courier New', monospace" font-size="9.5">
+    Intricate command cockpit of the CosmoByte-1 expedition rocket. Multiple flight conso
+  </text>
+  <text x="76" y="260" fill="#cbd5e1" font-family="'Courier New', monospace" font-size="9.5">
+    les, HUD visors, emergency launch lever.
+  </text>
+
+  <text x="36" y="280" fill="#f97316" font-family="'Courier New', monospace" font-size="10" font-weight="bold">
+    REQUIREMENTS:
+  </text>
+  <text x="36" y="294" fill="#94a3b8" font-family="'Courier New', monospace" font-size="9">
+    Sci-fi instrumentation, amber warning lamps, panoramic reinforced canopy showing the sky/launch gantry outside.
+  </text>
+
+  <text x="320" y="324" fill="#f97316" font-family="'Courier New', monospace" font-size="9" text-anchor="middle" letter-spacing="2">
+    ── COSMOBYTE ASSET PIPELINE ── READY FOR PRODUCTION DROP-IN ──
+  </text>
+</svg>

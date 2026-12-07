@@ -1,0 +1,4 @@
+SPRITE_STAR_SHARD_ITEM
+Recommended resolution: 64x64
+Format: PNG/SVG
+Background: Transparent

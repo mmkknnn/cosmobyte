@@ -1,0 +1,98 @@
+.scene2-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.company-hall-ambient {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 40%, rgba(56, 189, 248, 0.15) 0%, rgba(15, 23, 42, 0.6) 60%, #030712 100%);
+  pointer-events: none;
+}
+
+/* Hologram */
+.holo-briefing-podium {
+  position: absolute;
+  top: 70px;
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 20;
+  pointer-events: none;
+}
+
+.holo-globe {
+  position: relative;
+  width: 240px;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.holo-rings {
+  position: absolute;
+  width: 160px;
+  height: 160px;
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  border-radius: 50%;
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.3);
+  animation: rotateHolo 12s linear infinite;
+}
+
+.holo-target-marker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid #f472b6;
+  border-radius: 4px;
+  padding: 4px 10px;
+  box-shadow: 0 0 15px rgba(244, 114, 182, 0.4);
+}
+
+.marker-dot {
+  width: 8px;
+  height: 8px;
+  background: #f472b6;
+  border-radius: 50%;
+  animation: pulseDot 1s infinite;
+}
+
+.marker-label {
+  font-family: 'Courier New', monospace;
+  font-size: 11px;
+  font-weight: bold;
+  color: #fbcfe8;
+  letter-spacing: 1px;
+}
+
+/* Hall Telemetry */
+.hall-telemetry {
+  display: flex;
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.telemetry-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(11, 15, 25, 0.9);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: 4px;
+  padding: 6px 14px;
+  font-family: 'Courier New', monospace;
+  font-size: 11px;
+  color: #e2e8f0;
+  letter-spacing: 1px;
+}
+
+@keyframes rotateHolo {
+  0% { transform: rotateX(65deg) rotateZ(0deg); }
+  100% { transform: rotateX(65deg) rotateZ(360deg); }
+}

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+================================================================================
+ASSET PLACEHOLDER SPECIFICATION
+Name: UI_CREW_DOSSIER_FRAME
+Purpose: Dossier presentation card for the 5 crew members in Scene 2.
+Recommended resolution: 560×620
+Aspect ratio: 0.9:1
+Format: PNG
+Background: Transparent
+Description: Sci-fi personnel file card with biometric scanner frame, stat gauges, and holographic seal.
+Framing: Card modal frame.
+Additional Requirements: Retro-futuristic military/corporate registry styling.
+================================================================================
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 711" width="640" height="711">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#a855f7" stroke-width="0.5" stroke-opacity="0.25"/>
+    </pattern>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#0a0f1d" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="711" fill="#0b0f19" fill-opacity="0.9" rx="8" stroke="#a855f7" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect width="640" height="711" fill="url(#grid)" rx="6"/>
+
+  <!-- Corner tech brackets -->
+  <path d="M 12 28 L 12 12 L 28 12" fill="none" stroke="#a855f7" stroke-width="2"/>
+  <path d="M 612 12 L 628 12 L 628 28" fill="none" stroke="#a855f7" stroke-width="2"/>
+  <path d="M 12 683 L 12 699 L 28 699" fill="none" stroke="#a855f7" stroke-width="2"/>
+  <path d="M 612 699 L 628 699 L 628 683" fill="none" stroke="#a855f7" stroke-width="2"/>
+
+  <!-- Target crosshair in center -->
+  <circle cx="320" cy="355.5" r="36" fill="none" stroke="#a855f7" stroke-width="1.5" stroke-dasharray="6 4" stroke-opacity="0.6"/>
+  <line x1="274" y1="355.5" x2="366" y2="355.5" stroke="#a855f7" stroke-width="1" stroke-opacity="0.4"/>
+  <line x1="320" y1="309.5" x2="320" y2="401.5" stroke="#a855f7" stroke-width="1" stroke-opacity="0.4"/>
+
+  <!-- Header banner -->
+  <rect x="20" y="20" width="600" height="32" fill="url(#headerGrad)" rx="3" stroke="#a855f7" stroke-width="1"/>
+  <text x="32" y="41" fill="#ffffff" font-family="'Courier New', monospace" font-size="13" font-weight="bold" letter-spacing="1">
+    [PLACEHOLDER] :: UI_CREW_DOSSIER_FRAME
+  </text>
+  <rect x="530" y="26" width="80" height="20" fill="#a855f7" rx="2"/>
+  <text x="570" y="40" fill="#000000" font-family="'Courier New', monospace" font-size="10" font-weight="bold" text-anchor="middle">
+    560×620
+  </text>
+
+  <!-- Spec info card -->
+  <rect x="24" y="541" width="592" height="150" fill="#030712" fill-opacity="0.88" rx="4" stroke="#a855f7" stroke-width="1" stroke-opacity="0.5"/>
+
+  <text x="36" y="561" fill="#a855f7" font-family="'Courier New', monospace" font-size="11" font-weight="bold">
+    ASPECT RATIO: <tspan fill="#ffffff">0.9:1</tspan> | FORMAT: <tspan fill="#ffffff">PNG</tspan> | BG: <tspan fill="#ffffff">Transparent</tspan>
+  </text>
+
+  <text x="36" y="579" fill="#a855f7" font-family="'Courier New', monospace" font-size="11" font-weight="bold">
+    PURPOSE:
+  </text>
+  <text x="96" y="579" fill="#94a3b8" font-family="'Courier New', monospace" font-size="10">
+    Dossier presentation card for the 5 crew members in Scene 2.
+  </text>
+
+  <text x="36" y="597" fill="#a855f7" font-family="'Courier New', monospace" font-size="11" font-weight="bold">
+    DESC:
+  </text>
+  <text x="76" y="597" fill="#cbd5e1" font-family="'Courier New', monospace" font-size="9.5">
+    Sci-fi personnel file card with biometric scanner frame, stat gauges, and holographic
+  </text>
+  <text x="76" y="611" fill="#cbd5e1" font-family="'Courier New', monospace" font-size="9.5">
+     seal.
+  </text>
+
+  <text x="36" y="631" fill="#a855f7" font-family="'Courier New', monospace" font-size="10" font-weight="bold">
+    REQUIREMENTS:
+  </text>
+  <text x="36" y="645" fill="#94a3b8" font-family="'Courier New', monospace" font-size="9">
+    Framing: Card modal frame.. Retro-futuristic military/corporate registry styling.
+  </text>
+
+  <text x="320" y="675" fill="#a855f7" font-family="'Courier New', monospace" font-size="9" text-anchor="middle" letter-spacing="2">
+    ── COSMOBYTE ASSET PIPELINE ── READY FOR PRODUCTION DROP-IN ──
+  </text>
+</svg>

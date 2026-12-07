@@ -1,0 +1,12 @@
+EFFECT_EXPLOSION
+
+Recommended resolution: 128×128
+Aspect ratio: 1:1
+Format: SVG
+Background: Transparent
+
+Purpose:
+Burst effect on collision or obstacle destruction.
+
+Description:
+Fiery radial explosion with white core, orange fireball, smoke rim, flame rays, shockwave ring and sparks.

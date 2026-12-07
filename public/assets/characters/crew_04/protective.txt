@@ -1,0 +1,18 @@
+PORTRAIT_CREW04_BROCK_PROTECTIVE
+
+Recommended resolution: 512×512
+Aspect ratio: 1:1
+Format: PNG
+Background: Transparent
+
+Purpose:
+Sgt. Brock Tarkov - activating kinetic barrier shields.
+
+Description:
+Brock with fists raised, armor energizing with orange kinetic forcefield sparks, stern protective glare.
+
+Framing:
+Bust crop with raised armored gauntlets.
+
+Additional Requirements:
+Energy barrier glow around armor.

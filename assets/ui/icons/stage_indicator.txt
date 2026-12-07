@@ -1,0 +1,18 @@
+UI_ICON_STAGE_BADGE
+
+Recommended resolution: 48×48
+Aspect ratio: 1:1
+Format: PNG
+Background: Transparent
+
+Purpose:
+Current rocket stage HUD badge in minigame.
+
+Description:
+Rocket multi-stage graphic glyph indicating separation level (I, II, III).
+
+Framing:
+Square HUD icon.
+
+Additional Requirements:
+Crisp iconography.

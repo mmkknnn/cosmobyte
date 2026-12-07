@@ -1,0 +1,18 @@
+SPRITE_ROCKET_STAGE3
+
+Recommended resolution: 80×160
+Aspect ratio: 1:2
+Format: PNG
+Background: Transparent
+
+Purpose:
+Player ship during Stage 3 and orbital entry.
+
+Description:
+Orbital command capsule and hyperdrive ring of CosmoByte-1 entering outer space.
+
+Framing:
+Vertical upward alignment.
+
+Additional Requirements:
+Clean aerodynamic lines, pulsing warp core indicator.

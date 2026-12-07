@@ -1,0 +1,18 @@
+SPRITE_ATMOSPHERIC_BIRD
+
+Recommended resolution: 64×64
+Aspect ratio: 1:1
+Format: PNG
+Background: Transparent
+
+Purpose:
+Horizontal flying obstacle in atmospheric layer (Stage 1).
+
+Description:
+Flock bird or cyber-avian traversing horizontally across screen path.
+
+Framing:
+Side profile with wing flap motion frames.
+
+Additional Requirements:
+High contrast against sky gradient, clear hit box.

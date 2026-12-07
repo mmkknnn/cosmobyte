@@ -1,0 +1,18 @@
+UI_ICON_LIFE_HEART
+
+Recommended resolution: 48×48
+Aspect ratio: 1:1
+Format: PNG
+Background: Transparent
+
+Purpose:
+Life indicator in rocket flight minigame HUD.
+
+Description:
+16-bit glowing shield-heart energy cell icon.
+
+Framing:
+Square HUD icon.
+
+Additional Requirements:
+Pixel-perfect clarity at 24px and 48px.

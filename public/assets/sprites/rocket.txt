@@ -1,0 +1,18 @@
+SPRITE_ROCKET_STAGE1
+
+Recommended resolution: 128×256
+Aspect ratio: 1:2
+Format: PNG
+Background: Transparent
+
+Purpose:
+Player controlled ship during Stage 1 ascent in the arcade minigame.
+
+Description:
+Full CosmoByte-1 spacecraft with main fuselage and dual cryogenic booster tanks attached on lateral pylons.
+
+Framing:
+Top-down / rear-isometric vertical alignment, pointing upwards.
+
+Additional Requirements:
+Pixel-art sprite style, clean silhouette for precise hitbox detection.

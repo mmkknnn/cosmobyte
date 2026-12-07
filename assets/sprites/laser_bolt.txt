@@ -1,0 +1,4 @@
+SPRITE_LASER_BOLT
+Recommended resolution: 32x32
+Format: PNG/SVG
+Background: Transparent
