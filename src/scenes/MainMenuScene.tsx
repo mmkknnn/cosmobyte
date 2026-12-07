@@ -33,8 +33,8 @@ export const MainMenuScene: React.FC<SceneProps> = ({ onNextScene }) => {
     <div className="main-menu-container">
       <div className="menu-content">
         <h1 className="menu-title">
-          <span className="title-cosmo">COSMO</span>
-          <span className="title-byte">BYTE</span>
+          <span className="title-cosmo">АПОЛЛОН</span>
+          <span className="title-byte">-11</span>
         </h1>
         <p className="menu-subtitle">Секретный рецепт космического чуда</p>
 
